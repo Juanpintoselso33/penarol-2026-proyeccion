@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -37,7 +38,7 @@ on run argv
   tell application "Google Chrome"
     repeat with w in windows
       repeat with t in tabs of w
-        if URL of t starts with "https://x.com/OficialCAP" then
+        if URL of t starts with "https://x.com/OficialCAP" or URL of t is "https://x.com/explore" then
           return execute t javascript js
         end if
       end repeat
@@ -65,17 +66,31 @@ def log(msg):
 
 
 def js(code):
-    r = subprocess.run(["osascript", "-e", APPLESCRIPT, code], capture_output=True, text=True, timeout=40)
+    r = subprocess.run(["osascript", "-e", APPLESCRIPT, code], capture_output=True, text=True, timeout=120)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:300])
     return r.stdout.rstrip("\n")
 
 
+def nav(path):
+    return f"history.pushState({{}},'','{path}');dispatchEvent(new PopStateEvent('popstate'));'ok'"
+
+
 def leer_perfil():
-    ir = "if(location.pathname.replace(/\\/$/,'')!=='/OficialCAP'){location.href='https://x.com/OficialCAP'}else{location.reload()};'ok'"
-    if js(ir) == "NOTAB":
-        time.sleep(8)
-    time.sleep(7)
+    # Nada de location.reload(): tras una recarga X tarda minutos en dejar de «cargar» y Chrome
+    # retiene cada execute javascript hasta entonces (12/12 09:3x, timeouts de 40 y 120 s).
+    # Navegación interna de la SPA ida y vuelta: X vuelve a pedir el timeline sin recargar la pestaña.
+    if js("'ok'") == "NOTAB":  # la pestaña recién se creó: dejar que cargue una vez
+        time.sleep(20)
+    # dos llamadas separadas, sin setTimeout: Chrome frena los timers de ventanas en segundo plano y
+    # el execute javascript siguiente quedaba esperando 80-120 s (12/12 10:03)
+    js(nav("/explore"))
+    time.sleep(3)
+    js(nav("/OficialCAP"))
+    time.sleep(6)
+    if js("document.querySelectorAll('article').length+''") == "0":  # SPA trabada: carga completa
+        js("location.href='https://x.com/OficialCAP';'ok'")
+        time.sleep(25)
     tuits = {}
     for y in (0, 1500, 3000):  # el timeline es virtual: juntar varias alturas
         js(f"window.scrollTo(0,{y});'ok'")
@@ -83,6 +98,8 @@ def leer_perfil():
         out = js(LEER)
         if out and out != "NOTAB":
             for t in json.loads(out):
+                # el club escribe con letras negrita Unicode (𝗜𝗡𝗙𝗢𝗥𝗠𝗘): NFKC las vuelve texto normal
+                t["txt"] = unicodedata.normalize("NFKC", t["txt"])
                 tuits[t["id"]] = t
     js("window.scrollTo(0,0);'ok'")
     return list(tuits.values())
@@ -149,7 +166,7 @@ def ciclo(desde):
                            "tweet_id": t["id"], "fuente": f"@OficialCAP {h}: {t['txt'][:120]}"})
             nuevos += 1
             log(f"participación {p}")
-        relevante = re.search(r"escrutinio|informe|resultado|votos|datos oficiales|mesas|electo", t["txt"], re.I)
+        relevante = re.search(r"escrutinio|escrutad|informe|resultado|votos|datos oficiales|mesas|electo|conteo|primario", t["txt"], re.I)
         for m in (t["media"][:4] if relevante else []):
             img = bajar(m)
             try:
