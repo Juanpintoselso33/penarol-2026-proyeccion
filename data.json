@@ -1,0 +1,741 @@
+{
+ "actualizado": "2026-12-11T23:38:15-03:00",
+ "estado": "previa",
+ "eleccion": {
+  "nombre": "Elecciones del Club Atlético Peñarol 2026",
+  "fecha": "2026-12-12",
+  "horario": "10:00 a 20:00",
+  "padron": 26651,
+  "mesas": 65,
+  "fuente": "peñarol.org (listas autorizadas); El País 11/12/2026 (padrón y mesas)"
+ },
+ "formulas_meta": {
+  "damiani": {
+   "nombre": "Damiani – Ruibal",
+   "listas": "10 · 3 · 11 · 66",
+   "color": "#f5c400"
+  },
+  "solomita": {
+   "nombre": "Solomita – Trostchansky",
+   "listas": "1891 · 14 (oficialismo)",
+   "color": "#e8e8e8"
+  },
+  "evaristo": {
+   "nombre": "E. González – Guerra",
+   "listas": "21 · 135 · 7 · 82",
+   "color": "#4fa3e0"
+  },
+  "sanchez": {
+   "nombre": "S. Sánchez – A. González",
+   "listas": "6 · 87",
+   "color": "#e07b39"
+  },
+  "garcia": {
+   "nombre": "F. García – Gedanke",
+   "listas": "1414",
+   "color": "#a27ae0"
+  }
+ },
+ "votantes_esperados": {
+  "mediana": 13064,
+  "p10": 11708,
+  "p90": 14435
+ },
+ "participacion": [],
+ "ritmo_2023": [
+  {
+   "hora": "13:00",
+   "votos": 3901
+  },
+  {
+   "hora": "15:30",
+   "votos": 8501
+  },
+  {
+   "hora": "18:30",
+   "votos": 11872
+  },
+  {
+   "hora": "20:00",
+   "votos": 13051
+  }
+ ],
+ "previa": {
+  "encuestas_usadas": [
+   "oficialismo (Solomita) (2026-12-07)",
+   "lista 21 (Evaristo) (2026-12-07)"
+  ],
+  "formulas": [
+   {
+    "key": "damiani",
+    "nombre": "Damiani – Ruibal",
+    "listas": "10 · 3 · 11 · 66",
+    "color": "#f5c400",
+    "pct": 34.3,
+    "p10": 27.9,
+    "p90": 41.6,
+    "votos": 4435,
+    "p_presidente": 0.722,
+    "consejeros_med": 4,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.007,
+     0.13,
+     0.471,
+     0.318,
+     0.07,
+     0.004,
+     0.001,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "solomita",
+    "nombre": "Solomita – Trostchansky",
+    "listas": "1891 · 14 (oficialismo)",
+    "color": "#e8e8e8",
+    "pct": 23.8,
+    "p10": 15.6,
+    "p90": 31.6,
+    "votos": 3080,
+    "p_presidente": 0.099,
+    "consejeros_med": 3,
+    "consejeros_dist": [
+     0.014,
+     0.055,
+     0.29,
+     0.444,
+     0.173,
+     0.022,
+     0.001,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "evaristo",
+    "nombre": "E. González – Guerra",
+    "listas": "21 · 135 · 7 · 82",
+    "color": "#4fa3e0",
+    "pct": 26.3,
+    "p10": 17.8,
+    "p90": 34.3,
+    "votos": 3391,
+    "p_presidente": 0.179,
+    "consejeros_med": 3,
+    "consejeros_dist": [
+     0.011,
+     0.038,
+     0.199,
+     0.431,
+     0.262,
+     0.054,
+     0.004,
+     0.001,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "sanchez",
+    "nombre": "S. Sánchez – A. González",
+    "listas": "6 · 87",
+    "color": "#e07b39",
+    "pct": 9.7,
+    "p10": 6.1,
+    "p90": 13.6,
+    "votos": 1250,
+    "p_presidente": 0.0,
+    "consejeros_med": 1,
+    "consejeros_dist": [
+     0.412,
+     0.526,
+     0.06,
+     0.001,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "garcia",
+    "nombre": "F. García – Gedanke",
+    "listas": "1414",
+    "color": "#a27ae0",
+    "pct": 5.8,
+    "p10": 1.3,
+    "p90": 10.1,
+    "votos": 743,
+    "p_presidente": 0.0,
+    "consejeros_med": 0,
+    "consejeros_dist": [
+     0.835,
+     0.158,
+     0.007,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "consejo": {
+   "reparto": {
+    "damiani": 4,
+    "solomita": 3,
+    "evaristo": 3,
+    "sanchez": 1,
+    "garcia": 0
+   },
+   "prob": 0.124
+  },
+  "votantes_p10_p90": [
+   11641,
+   14347
+  ],
+  "nota": "Encuestas de parte, sin historia para medir su sesgo: el rango es ancho a propósito."
+ },
+ "encuestas": [
+  {
+   "fecha": "2026-10-18",
+   "casa": "Padre y Decano (web abierta)",
+   "encuestadora": "propia",
+   "n": 1704,
+   "metodo": "online sin verificar socio",
+   "fuente": "El País 11/10/2026 (parcial)",
+   "valores": {
+    "damiani": 17.1,
+    "solomita": null,
+    "evaristo": 4.8,
+    "sanchez": 5.8,
+    "garcia": 1.9,
+    "lasalvia": 3.1,
+    "schiavi": 0.5,
+    "ruglio": 15.4,
+    "lazzarino": 38.6,
+    "indecisos": 10.9
+   }
+  },
+  {
+   "fecha": "2026-10-20",
+   "casa": "Padre y Decano (web abierta)",
+   "encuestadora": "propia",
+   "n": null,
+   "metodo": "online ponderada sin verificar",
+   "fuente": "El País 20/10/2026",
+   "valores": {
+    "damiani": 19.8,
+    "solomita": null,
+    "evaristo": 6.2,
+    "sanchez": 6.0,
+    "garcia": 1.9,
+    "lasalvia": 2.9,
+    "schiavi": 0.7,
+    "ruglio": 19.8,
+    "lazzarino": 29.9,
+    "indecisos": 10.7
+   }
+  },
+  {
+   "fecha": "2026-10-24",
+   "casa": "(acceso de Ovación)",
+   "encuestadora": "Fradata",
+   "n": 500,
+   "metodo": "formulario digital ±4",
+   "fuente": "El País 29/10/2026",
+   "valores": {
+    "damiani": 39.0,
+    "solomita": null,
+    "evaristo": 6.0,
+    "sanchez": 4.0,
+    "garcia": 1.0,
+    "lasalvia": 2.0,
+    "schiavi": 2.0,
+    "ruglio": 26.0,
+    "lazzarino": 4.0,
+    "indecisos": 16.0
+   }
+  },
+  {
+   "fecha": "2026-10-27",
+   "casa": "oficialismo",
+   "encuestadora": "s/d",
+   "n": 500,
+   "metodo": "telefónica",
+   "fuente": "El País 27/10/2026 (otros 4%)",
+   "valores": {
+    "damiani": 29.0,
+    "solomita": 2.0,
+    "evaristo": null,
+    "sanchez": 3.0,
+    "garcia": null,
+    "lasalvia": null,
+    "schiavi": null,
+    "ruglio": 32.0,
+    "lazzarino": 5.0,
+    "indecisos": 25.0
+   }
+  },
+  {
+   "fecha": "2026-11-22",
+   "casa": "listas 6 y 53 (Sánchez)",
+   "encuestadora": "s/d",
+   "n": null,
+   "metodo": "s/d",
+   "fuente": "Cadena del Mar 22/11/2026",
+   "valores": {
+    "damiani": 36.0,
+    "solomita": 6.8,
+    "evaristo": 15.2,
+    "sanchez": 16.8,
+    "garcia": 2.6,
+    "lasalvia": 2.3,
+    "schiavi": 0.3,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": 19.4
+   }
+  },
+  {
+   "fecha": "2026-11-22",
+   "casa": "lista 21 (Evaristo)",
+   "encuestadora": "s/d",
+   "n": null,
+   "metodo": "s/d",
+   "fuente": "Cadena del Mar 22/11/2026",
+   "valores": {
+    "damiani": 29.2,
+    "solomita": 10.2,
+    "evaristo": 22.6,
+    "sanchez": 9.8,
+    "garcia": 7.4,
+    "lasalvia": 3.0,
+    "schiavi": 1.0,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": 16.8
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "casa": "oficialismo (Solomita)",
+   "encuestadora": "s/d",
+   "n": 900,
+   "metodo": "s/d",
+   "fuente": "la diaria 02/12/2026; eleccionesmanya.com",
+   "valores": {
+    "damiani": 30.7,
+    "solomita": 23.9,
+    "evaristo": 19.9,
+    "sanchez": 9.8,
+    "garcia": 1.3,
+    "lasalvia": null,
+    "schiavi": null,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": null
+   }
+  },
+  {
+   "fecha": "2026-12-01",
+   "casa": "lista 21 (Evaristo)",
+   "encuestadora": "Business Trends Uruguay",
+   "n": 427,
+   "metodo": "s/d",
+   "fuente": "la diaria 02/12/2026",
+   "valores": {
+    "damiani": 28.2,
+    "solomita": 10.0,
+    "evaristo": 24.9,
+    "sanchez": 13.0,
+    "garcia": 4.0,
+    "lasalvia": null,
+    "schiavi": 0.5,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": 19.5
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "casa": "oficialismo (Solomita)",
+   "encuestadora": "s/d",
+   "n": 250,
+   "metodo": "± 6.16",
+   "fuente": "El País 08/12/2026",
+   "valores": {
+    "damiani": 30.9,
+    "solomita": 24.4,
+    "evaristo": 18.7,
+    "sanchez": 9.2,
+    "garcia": 3.2,
+    "lasalvia": null,
+    "schiavi": null,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": 12.6
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "casa": "lista 21 (Evaristo)",
+   "encuestadora": "s/d (panel IVR)",
+   "n": 948,
+   "metodo": "panel telefónico automático ±3.3",
+   "fuente": "El País 08/12/2026",
+   "valores": {
+    "damiani": 30.4,
+    "solomita": 18.1,
+    "evaristo": 28.8,
+    "sanchez": 8.2,
+    "garcia": 7.3,
+    "lasalvia": null,
+    "schiavi": null,
+    "ruglio": null,
+    "lazzarino": null,
+    "indecisos": 4.6
+   }
+  }
+ ],
+ "historia": {
+  "resultados": [
+   {
+    "anio": "2008",
+    "candidato": "Juan Pedro Damiani",
+    "votos": "1400",
+    "pct_sobre_votantes": "45.3",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026 (n6059854); Wikipedia da 1346/3030"
+   },
+   {
+    "anio": "2008",
+    "candidato": "Daniel Benech",
+    "votos": "922",
+    "pct_sobre_votantes": "29.8",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2008",
+    "candidato": "Juan Ramón Rodríguez Puppo",
+    "votos": "634",
+    "pct_sobre_votantes": "20.5",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2011",
+    "candidato": "Juan Pedro Damiani",
+    "votos": "2099",
+    "pct_sobre_votantes": "58",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2011",
+    "candidato": "Daniel Viñas",
+    "votos": "913",
+    "pct_sobre_votantes": "25",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2011",
+    "candidato": "Ricardo Rachetti",
+    "votos": "399",
+    "pct_sobre_votantes": "11",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2011",
+    "candidato": "Andrés Sanguinetti",
+    "votos": "170",
+    "pct_sobre_votantes": "4",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2011",
+    "candidato": "Alexis Spinelli",
+    "votos": "114",
+    "pct_sobre_votantes": "3",
+    "consejeros": "",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2014",
+    "candidato": "Juan Pedro Damiani",
+    "votos": "3175",
+    "pct_sobre_votantes": "41",
+    "consejeros": "5",
+    "fuente": "El Observador 16/10/2026; consejeros por D'Hondt [reconstruido]"
+   },
+   {
+    "anio": "2014",
+    "candidato": "Marcelo Areco",
+    "votos": "2286",
+    "pct_sobre_votantes": "29",
+    "consejeros": "3",
+    "fuente": "El Observador 16/10/2026; consejeros [reconstruido]"
+   },
+   {
+    "anio": "2014",
+    "candidato": "Ignacio Ruglio",
+    "votos": "1259",
+    "pct_sobre_votantes": "16",
+    "consejeros": "2",
+    "fuente": "El Observador 16/10/2026; la diaria 19/11/2023 (2 cargos)"
+   },
+   {
+    "anio": "2014",
+    "candidato": "Edgar Welker",
+    "votos": "1100",
+    "pct_sobre_votantes": "14",
+    "consejeros": "1",
+    "fuente": "El Observador 16/10/2026; peñarol.org (Welker en el consejo)"
+   },
+   {
+    "anio": "2017",
+    "candidato": "Jorge Barrera",
+    "votos": "3155",
+    "pct_sobre_votantes": "35.8",
+    "consejeros": "4",
+    "fuente": "la diaria 11/12/2017"
+   },
+   {
+    "anio": "2017",
+    "candidato": "Marcelo Areco",
+    "votos": "2609",
+    "pct_sobre_votantes": "29.6",
+    "consejeros": "4",
+    "fuente": "la diaria 11/12/2017"
+   },
+   {
+    "anio": "2017",
+    "candidato": "Ignacio Ruglio",
+    "votos": "2590",
+    "pct_sobre_votantes": "29.4",
+    "consejeros": "3",
+    "fuente": "la diaria 11/12/2017"
+   },
+   {
+    "anio": "2017",
+    "candidato": "José Carlos Domínguez",
+    "votos": "232",
+    "pct_sobre_votantes": "2.6",
+    "consejeros": "0",
+    "fuente": "la diaria 11/12/2017"
+   },
+   {
+    "anio": "2017",
+    "candidato": "Julio Trostchansky",
+    "votos": "229",
+    "pct_sobre_votantes": "2.6",
+    "consejeros": "0",
+    "fuente": "la diaria 11/12/2017"
+   },
+   {
+    "anio": "2020",
+    "candidato": "Ignacio Ruglio",
+    "votos": "3181",
+    "pct_sobre_votantes": "33.8",
+    "consejeros": "4",
+    "fuente": "Montevideo Portal 05/12/2020; El País"
+   },
+   {
+    "anio": "2020",
+    "candidato": "Juan Pedro Damiani",
+    "votos": "2954",
+    "pct_sobre_votantes": "31.4",
+    "consejeros": "4",
+    "fuente": "Montevideo Portal 05/12/2020"
+   },
+   {
+    "anio": "2020",
+    "candidato": "Guillermo Varela",
+    "votos": "1420",
+    "pct_sobre_votantes": "15.1",
+    "consejeros": "2",
+    "fuente": "El Observador 06/12/2020"
+   },
+   {
+    "anio": "2020",
+    "candidato": "Evaristo González",
+    "votos": "1113",
+    "pct_sobre_votantes": "11.8",
+    "consejeros": "1",
+    "fuente": "Montevideo Portal 05/12/2020"
+   },
+   {
+    "anio": "2020",
+    "candidato": "Mario Colla",
+    "votos": "737",
+    "pct_sobre_votantes": "7.8",
+    "consejeros": "0",
+    "fuente": "Montevideo Portal 05/12/2020"
+   },
+   {
+    "anio": "2023",
+    "candidato": "Ignacio Ruglio",
+    "votos": "5710",
+    "pct_sobre_votantes": "43.78",
+    "consejeros": "5",
+    "fuente": "Montevideo Portal 22/11/2023; El País 22/11/2023"
+   },
+   {
+    "anio": "2023",
+    "candidato": "Evaristo González",
+    "votos": "5025",
+    "pct_sobre_votantes": "38.53",
+    "consejeros": "5",
+    "fuente": "Montevideo Portal 22/11/2023 (El Observador da 5030)"
+   },
+   {
+    "anio": "2023",
+    "candidato": "Edgardo Novick",
+    "votos": "1921",
+    "pct_sobre_votantes": "14.73",
+    "consejeros": "1",
+    "fuente": "Montevideo Portal 22/11/2023"
+   },
+   {
+    "anio": "2023",
+    "candidato": "Gastón Tealdi",
+    "votos": "316",
+    "pct_sobre_votantes": "2.42",
+    "consejeros": "0",
+    "fuente": "Montevideo Portal 22/11/2023"
+   },
+   {
+    "anio": "2023",
+    "candidato": "En blanco",
+    "votos": "32",
+    "pct_sobre_votantes": "0.25",
+    "consejeros": "",
+    "fuente": "El País 22/11/2023"
+   },
+   {
+    "anio": "2023",
+    "candidato": "Anulados",
+    "votos": "39",
+    "pct_sobre_votantes": "0.30",
+    "consejeros": "",
+    "fuente": "El País 22/11/2023"
+   }
+  ],
+  "padron": [
+   {
+    "anio": "2008",
+    "habilitados": "6159",
+    "votaron": "3092",
+    "participacion_pct": "50",
+    "fuente": "El Observador 16/10/2026 (n6059854)"
+   },
+   {
+    "anio": "2011",
+    "habilitados": "7443",
+    "votaron": "3646",
+    "participacion_pct": "49",
+    "fuente": "El Observador 16/10/2026"
+   },
+   {
+    "anio": "2014",
+    "habilitados": "15034",
+    "votaron": "7853",
+    "participacion_pct": "52.2",
+    "fuente": "El Observador 16/10/2026; peñarol.org 2014"
+   },
+   {
+    "anio": "2017",
+    "habilitados": "17496",
+    "votaron": "8815",
+    "participacion_pct": "50.3",
+    "fuente": "El Observador 16/10/2026; la diaria 11/12/2017"
+   },
+   {
+    "anio": "2020",
+    "habilitados": "22293",
+    "votaron": "9405",
+    "participacion_pct": "41",
+    "fuente": "El Observador 16/10/2026 (pandemia)"
+   },
+   {
+    "anio": "2023",
+    "habilitados": "26513",
+    "votaron": "13043",
+    "participacion_pct": "49.2",
+    "fuente": "El Observador 16/10/2026 (El País 18/11/2023 da 26.512: 23.422 activos + 3.090 vitalicios/honorarios; 24.165 Mvd+Canelones y 2.347 interior)"
+   },
+   {
+    "anio": "2026",
+    "habilitados": "26651",
+    "votaron": "",
+    "participacion_pct": "",
+    "fuente": "El País 11/12/2026 (El Observador 05/11/2026 daba 26.659 al cierre del padrón)"
+   }
+  ],
+  "noche_2023": [
+   {
+    "hora": "13:00",
+    "texto": "3.901 votos emitidos (@OficialCAP)"
+   },
+   {
+    "hora": "15:30",
+    "texto": "8.501 votos emitidos"
+   },
+   {
+    "hora": "18:30",
+    "texto": "11.872 votos emitidos"
+   },
+   {
+    "hora": "20:00",
+    "texto": "Cierre de mesas en el Palacio y en el interior"
+   },
+   {
+    "hora": "21:15",
+    "texto": "1.er informe oficial: 21 de 64 mesas, 1.738 votos. Ruglio 706, Evaristo 545, Novick 177, Tealdi 39"
+   },
+   {
+    "hora": "21:45",
+    "texto": "2.º informe: 40 de 64 mesas, 6.397 votos. Ruglio 2.484, Evaristo 2.039, Novick 723, Tealdi 136"
+   },
+   {
+    "hora": "21:55",
+    "texto": "Ruglio celebra la reelección"
+   },
+   {
+    "hora": "22:20",
+    "texto": "Primario completo: 13.051 votos. Ruglio 5.331, Evaristo 4.633, Novick 1.733, Tealdi 289; 1.000 observados"
+   },
+   {
+    "hora": "mié 22/11 18:00",
+    "texto": "Final con 987 observados: Ruglio 5.710 (43,8 %), Evaristo 5.025 (38,5 %). Consejo 5-5-1"
+   }
+  ]
+ },
+ "vivo": null,
+ "ciclo": {
+  "hora": "23:38:15",
+  "colector_x": "sin leer",
+  "informes_pendientes_de_verificacion": 0
+ }
+}
