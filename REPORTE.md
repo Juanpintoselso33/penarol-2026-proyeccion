@@ -67,3 +67,13 @@ Entrada: manual (yo o Juan cargamos cada informe en 30 s) + un lector de los en 
 - Ensayo 2023 (`research/ensayo_2023.md`): con el 1.er corte (33 % de las mesas) el modelo ya daba ganador a Ruglio
   (98 %) con el final dentro del intervalo; el consejo exacto (5-5-1) recién salía con el primario completo.
 - Runbook de la noche en `CLAUDE.md`. Tablero local en http://localhost:8765/dash/ (sin publicar).
+
+## 6. Actualización 12/12 (madrugada): publicado y automático
+- Sitio: https://juanpintoselso33.github.io/penarol-2026-proyeccion/ (pestañas En vivo, Previa, Encuestas con
+  promediador, Historia, Metodología). Datos en la rama `datos`; job de launchd cada 2 min.
+- **Corrección importante:** los informes oficiales de @OficialCAP traen **votos absolutos** por fórmula y por lista
+  (vistos en las imágenes de 2023, `data/raw/ensayo2023/`). Con 21 de 64 mesas había 1.738 votos (13 %), no un 33 %.
+  El modelo ahora mide el avance por votos; K se recalibró a 5 pts.
+- El club avisó el 9/12 (@OficialCAP) que el resultado final no sale el sábado: los observados se cuentan entre
+  domingo y lunes.
+- No existe API ni página de resultados del club. Fuente única: imágenes en X, leídas solas y con aritmética validada.
