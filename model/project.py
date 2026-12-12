@@ -20,7 +20,7 @@ from __future__ import annotations
 import csv
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -216,7 +216,11 @@ def run(cortes_path=LIVE, out_dir=OUT, extra=None):
     tot = total_esperado(cortes, np.random.default_rng(3), N_SIM)
     actual, hist = en_vivo(cortes)
     estado = "previa"
-    if any(c["tipo"] == "participacion" for c in cortes):
+    ahora = datetime.now(timezone(timedelta(hours=-3)))  # Montevideo
+    dia = ahora.replace(year=2026, month=12, day=12)
+    if ahora >= dia.replace(hour=20, minute=0, second=0) and ahora.date() >= dia.date():
+        estado = "cerrado"  # urnas cerradas, sin informe todavía
+    elif ahora >= dia.replace(hour=10, minute=0, second=0) or any(c["tipo"] == "participacion" for c in cortes):
         estado = "votacion"
     if actual:
         estado = "escrutinio_completo" if actual["mesas_escrutadas"] and actual["mesas_total"] and \

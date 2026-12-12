@@ -30,8 +30,8 @@ const sw = k => `<span class="sw" style="background:${meta(k).color}"></span>`;
 function renderVivo() {
   const v = D.vivo, e = D.estado;
   const badge = $('badge');
-  badge.className = 'vivo' + (e === 'escrutinio' || e === 'votacion' ? ' on' : e === 'escrutinio_completo' ? ' fin' : '');
-  badge.textContent = { previa: 'Antes de la votación', votacion: '● Votación en curso', escrutinio: '● Escrutinio en curso',
+  badge.className = 'vivo' + (e === 'escrutinio' || e === 'votacion' || e === 'cerrado' ? ' on' : e === 'escrutinio_completo' ? ' fin' : '');
+  badge.textContent = { previa: 'Antes de la votación', votacion: '● Votación en curso', cerrado: '● Urnas cerradas: esperando el primer informe', escrutinio: '● Escrutinio en curso',
     escrutinio_completo: 'Escrutinio primario completo' }[e] || e;
 
   const part = D.participacion.at(-1);
@@ -45,6 +45,7 @@ function renderVivo() {
   const avisos = [];
   if (!v) avisos.push(e === 'previa'
     ? 'La votación es el sábado 12/12 de 10 a 20 h. Hasta el primer informe oficial (en 2023 fue a las 21:15) la proyección es la de las encuestas.'
+    : e === 'cerrado' ? 'Urnas cerradas a las 20:00. El primer informe oficial de escrutinio se espera alrededor de las 21:15 (como en 2023). Mientras tanto se muestra la proyección por encuestas.'
     : 'Votación en curso. El primer informe de escrutinio se espera alrededor de las 21:15 (como en 2023). Mientras tanto se muestra la proyección por encuestas.');
   if (v) {
     const ord = v.formulas.slice().sort((a, b) => b.p_presidente - a.p_presidente)[0];
