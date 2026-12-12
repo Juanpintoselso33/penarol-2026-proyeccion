@@ -6,3 +6,4 @@ data/raw/2026/
 logs/
 .venv/
 *.tmp
+BRIEF.md
