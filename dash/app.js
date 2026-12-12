@@ -49,7 +49,7 @@ function renderVivo() {
   if (v) {
     const ord = v.formulas.slice().sort((a, b) => b.p_presidente - a.p_presidente)[0];
     avisos.push(`<b>${ord.nombre}</b>: ${pc(ord.p_presidente * 100, 0)} % de probabilidad de presidir según el informe de las ${v.hora}.`);
-    avisos.push(`Probabilidad de que el presidente quede matemáticamente definido sin esperar los observados (se cuentan el miércoles): ${pc(v.p_presidente_sin_observados * 100, 0)} %.`);
+    avisos.push(`Probabilidad de que el presidente quede matemáticamente definido sin esperar los observados (el club los cuenta entre domingo y lunes): ${pc(v.p_presidente_sin_observados * 100, 0)} %.`);
   }
   if (D.ciclo?.informes_pendientes_de_verificacion) avisos.push(`Hay ${D.ciclo.informes_pendientes_de_verificacion} imagen(es) del club en revisión: no cerró su aritmética y no se cargaron.`);
   $('aviso').innerHTML = avisos.join('<br>');

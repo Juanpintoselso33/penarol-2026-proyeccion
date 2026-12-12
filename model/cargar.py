@@ -1,40 +1,20 @@
-"""Cargar un corte a mano (lo más rápido la noche de la elección) y reproyectar.
+"""Carga manual de respaldo (si el colector de X falla o un informe queda pendiente de verificación).
 
-Participación (de los tuits de @OficialCAP durante el día):
-    python model/cargar.py part 13:00 4100 --fuente "@OficialCAP 13:00"
-Escrutinio acumulado, en % (como los informes de 2023) o en votos (si la suma pasa de 100 se toman como votos):
-    python model/cargar.py esc 21:15 --mesas 21 --total 65 damiani=31.2 solomita=22 evaristo=25 sanchez=8 garcia=4
-Deshacer el último corte:
-    python model/cargar.py deshacer
+    python model/cargar.py part 13:00 4100 [--fuente "@OficialCAP"]
+    python model/cargar.py esc 21:15 --mesas 21 [--total-mesas 65] damiani=520 solomita=380 evaristo=450 \
+        sanchez=150 garcia=70 --observados 250 --blanco 3 --anulados 4 --total 1827 [--fuente ...]
+    python model/cargar.py deshacer | ver
 
-Cada carga reescribe data/out/data.json y history.json (el tablero los relee solo cada 30 s).
+Escribe data/live/cortes.json (el mismo archivo que usa el colector) y reproyecta data/out/.
+El ciclo de launchd lo publica en su próxima vuelta (≤ 2 min).
 """
 import argparse
-import csv
-import os
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import project as P  # noqa: E402
-
-CAMPOS = ["tipo", "hora", "mesas_escrutadas", "mesas_total", "votos_emitidos", *P.KEYS, "fuente"]
-
-
-def leer():
-    if not P.LIVE.exists():
-        return []
-    return list(csv.DictReader(open(P.LIVE, encoding="utf-8")))
-
-
-def escribir(rows):
-    P.LIVE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = P.LIVE.with_suffix(".tmp")
-    with open(tmp, "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, CAMPOS)
-        w.writeheader()
-        w.writerows(rows)
-    os.replace(tmp, P.LIVE)
 
 
 def main():
@@ -43,38 +23,40 @@ def main():
     ap.add_argument("hora", nargs="?")
     ap.add_argument("resto", nargs="*")
     ap.add_argument("--mesas", type=int)
-    ap.add_argument("--total", type=int, default=65)  # 44 Palacio + 2 observados + 19 interior (El País 11/12/2026)
-    ap.add_argument("--fuente", default="")
+    ap.add_argument("--total-mesas", type=int, default=65)
+    ap.add_argument("--observados", type=int, default=0)
+    ap.add_argument("--blanco", type=int, default=0)
+    ap.add_argument("--anulados", type=int, default=0)
+    ap.add_argument("--total", type=int)
+    ap.add_argument("--fuente", default="carga manual")
     a = ap.parse_args()
-    rows = leer()
+    cortes = P.leer_cortes()
     if a.accion == "deshacer":
-        rows = rows[:-1]
+        cortes = cortes[:-1]
     elif a.accion == "part":
-        rows.append({"tipo": "participacion", "hora": a.hora, "votos_emitidos": a.resto[0], "fuente": a.fuente})
+        cortes.append({"tipo": "participacion", "hora": a.hora, "votos_emitidos": int(a.resto[0].replace(".", "")),
+                       "fuente": a.fuente})
     elif a.accion == "esc":
-        r = {"tipo": "escrutinio", "hora": a.hora, "mesas_escrutadas": a.mesas or "", "mesas_total": a.total,
-             "fuente": a.fuente}
+        f = {}
         for kv in a.resto:
             k, v = kv.split("=")
             if k not in P.KEYS:
                 sys.exit(f"fórmula desconocida: {k} (usar {', '.join(P.KEYS)})")
-            r[k] = v.replace(",", ".")
-        faltan = [k for k in P.KEYS if k not in r]
-        if faltan:
-            print("aviso: sin dato para", faltan, "(se toman como 0)")
-        rows.append(r)
+            f[k] = int(v.replace(".", ""))
+        if set(f) != set(P.KEYS):
+            sys.exit(f"faltan fórmulas: {set(P.KEYS) - set(f)}")
+        tot = a.total or sum(f.values()) + a.observados + a.blanco + a.anulados
+        cortes.append({"tipo": "escrutinio", "hora": a.hora, "mesas_escrutadas": a.mesas, "mesas_total": a.total_mesas,
+                       "formulas": f, "blanco": a.blanco, "anulados": a.anulados, "observados": a.observados,
+                       "total": tot, "listas": {}, "fuente": a.fuente})
     if a.accion != "ver":
-        escribir(rows)
-    for r in rows:
-        print({k: v for k, v in r.items() if v})
+        P.LIVE.parent.mkdir(parents=True, exist_ok=True)
+        P.LIVE.write_text(json.dumps(cortes, ensure_ascii=False, indent=1), encoding="utf-8")
+    for c in cortes:
+        print(c["tipo"], c["hora"], c.get("formulas") or c.get("votos_emitidos"))
     d = P.run()
-    blo = d["vivo"] or d["previa"]
-    print("\n", "VIVO" if d["vivo"] else "PREVIA", "· votantes esperados", d["votantes_esperados"]["mediana"])
-    for f in blo["formulas"]:
-        print(f"  {f['nombre']:26s} {f['pct']:5.1f} [{f['p10']:4.1f}-{f['p90']:4.1f}]  P(pres) {f['p_presidente']:.2f}"
-              f"  consejeros {f['consejeros_med']}")
-    if d["vivo"]:
-        print("  P(presidente definido sin observados):", d["vivo"]["p_presidente_sin_observados"])
+    for x in (d["vivo"] or d["previa"])["formulas"]:
+        print(f"  {x['nombre']:26s} {x['pct']:5.1f} [{x['p10']:4.1f}-{x['p90']:4.1f}]  P(pres) {x['p_presidente']:.2f}")
 
 
 if __name__ == "__main__":
