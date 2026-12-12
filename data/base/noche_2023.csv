@@ -1,0 +1,10 @@
+hora,evento,mesas_escrutadas,mesas_total,votos_emitidos,ruglio_pct,evaristo_pct,novick_pct,tealdi_pct,blanco_pct,anulado_pct,observado_pct,fuente
+13:00,participacion,,,3901,,,,,,,,@OficialCAP vía Telenoche 18/11/2023
+15:30,participacion,,,8501,,,,,,,,@OficialCAP vía Telenoche
+18:30,participacion,,,11872,,,,,,,,@OficialCAP vía Telenoche
+20:00,cierre de mesas,,,,,,,,,,,El País en vivo
+21:15,1er informe oficial escrutinio primario (imagen en X),21,64,,40.6,31.4,10.2,2.2,0.1,0.2,15.3,El País en vivo 19/11/2023
+21:30,conteo de prensa (Sport 890 / Subrayado) 10.750 votos,,,10750,43.6,38.6,15.0,2.5,,,,Subrayado 18/11/2023 (4684/4152/1608/271)
+21:45,2do informe oficial (imagen en X),40,64,,38.8,31.9,11.3,2.1,,,,El País en vivo
+22:20,resultado primario completo,64,64,13051,40.8,35.5,13.3,2.2,,,7.27,El País en vivo; la diaria
+2023-11-22 18:00,escrutinio de 987 observados y final,,,13043,43.78,38.53,14.73,2.42,0.25,0.30,,Montevideo Portal 22/11/2023

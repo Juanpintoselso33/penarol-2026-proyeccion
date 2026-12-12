@@ -1,0 +1,83 @@
+{
+ "es_informe": true,
+ "titulo": "ELECCIONES 2023 | ESCRUTINIO PRIMARIO",
+ "mesas_escrutadas": 21,
+ "mesas_total": 64,
+ "formulas": [
+  {
+   "nombre": "GONZÁLEZ - VARELA",
+   "votos": 545
+  },
+  {
+   "nombre": "NOVICK - RUIBAL",
+   "votos": 177
+  },
+  {
+   "nombre": "RUGLIO - ZAIDENSZTAT",
+   "votos": 706
+  },
+  {
+   "nombre": "TEALDI - DE MARÍA",
+   "votos": 39
+  }
+ ],
+ "blanco": 2,
+ "anulados": 3,
+ "observados": 266,
+ "total": 1738,
+ "listas": [
+  {
+   "lista": "3",
+   "votos": 131
+  },
+  {
+   "lista": "6",
+   "votos": 96
+  },
+  {
+   "lista": "11",
+   "votos": 89
+  },
+  {
+   "lista": "21",
+   "votos": 131
+  },
+  {
+   "lista": "129",
+   "votos": 98
+  },
+  {
+   "lista": "LEMA G-V",
+   "votos": 0
+  },
+  {
+   "lista": "8",
+   "votos": 82
+  },
+  {
+   "lista": "60",
+   "votos": 34
+  },
+  {
+   "lista": "2050",
+   "votos": 60
+  },
+  {
+   "lista": "LEMA N-R",
+   "votos": 1
+  },
+  {
+   "lista": "1891",
+   "votos": 706
+  },
+  {
+   "lista": "97",
+   "votos": 39
+  }
+ ],
+ "total_listas": 1467,
+ "votos_emitidos_participacion": null,
+ "errores": [],
+ "valido": true,
+ "modelo": "sonnet"
+}

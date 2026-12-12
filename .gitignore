@@ -1,0 +1,8 @@
+__pycache__/
+data/out/
+data/out_prueba/
+data/live/
+data/raw/2026/
+logs/
+.venv/
+*.tmp

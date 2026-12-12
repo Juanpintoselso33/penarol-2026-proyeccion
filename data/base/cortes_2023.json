@@ -1,0 +1,101 @@
+[
+ {
+  "tipo": "participacion",
+  "hora": "13:00",
+  "votos_emitidos": 3901,
+  "fuente": "@OficialCAP 18/11/2023 vía Telenoche"
+ },
+ {
+  "tipo": "participacion",
+  "hora": "15:30",
+  "votos_emitidos": 8501,
+  "fuente": "@OficialCAP 18/11/2023 vía Telenoche"
+ },
+ {
+  "tipo": "participacion",
+  "hora": "18:30",
+  "votos_emitidos": 11872,
+  "fuente": "@OficialCAP 18/11/2023 vía Telenoche"
+ },
+ {
+  "tipo": "escrutinio",
+  "hora": "21:15",
+  "tweet_id": "1726031301109592409",
+  "mesas_escrutadas": 21,
+  "mesas_total": 64,
+  "formulas": {
+   "evaristo": 545,
+   "novick": 177,
+   "ruglio": 706,
+   "tealdi": 39
+  },
+  "blanco": 2,
+  "anulados": 3,
+  "observados": 266,
+  "total": 1738,
+  "listas": {
+   "3": 131,
+   "6": 96,
+   "11": 89,
+   "21": 131,
+   "129": 98,
+   "LEMA G-V": 0,
+   "8": 82,
+   "60": 34,
+   "2050": 60,
+   "LEMA N-R": 1,
+   "1891": 706,
+   "97": 39
+  },
+  "fuente": "@OficialCAP informe 1 (imagen leída por ocr.py, aritmética validada)"
+ },
+ {
+  "tipo": "escrutinio",
+  "hora": "21:45",
+  "tweet_id": "1726039837298381258",
+  "mesas_escrutadas": 40,
+  "mesas_total": 64,
+  "formulas": {
+   "evaristo": 2039,
+   "novick": 723,
+   "ruglio": 2484,
+   "tealdi": 136
+  },
+  "blanco": 5,
+  "anulados": 10,
+  "observados": 1000,
+  "total": 6397,
+  "listas": {
+   "3": 495,
+   "6": 353,
+   "11": 345,
+   "21": 514,
+   "129": 332,
+   "LEMA G-V": 0,
+   "8": 333,
+   "60": 187,
+   "2050": 200,
+   "LEMA N-R": 3,
+   "1891": 2484,
+   "97": 136
+  },
+  "fuente": "@OficialCAP informe 2 (imagen leída por ocr.py, aritmética validada)"
+ },
+ {
+  "tipo": "escrutinio",
+  "hora": "22:20",
+  "mesas_escrutadas": 64,
+  "mesas_total": 64,
+  "formulas": {
+   "ruglio": 5331,
+   "evaristo": 4633,
+   "novick": 1733,
+   "tealdi": 289
+  },
+  "blanco": null,
+  "anulados": null,
+  "observados": 1000,
+  "total": 13051,
+  "fuente": "Primario completo, El País en vivo 18/11/2023 (sin imagen)"
+ }
+]

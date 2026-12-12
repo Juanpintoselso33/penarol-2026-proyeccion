@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elecciones Peñarol 2026 · proyección</title>
+<meta name="description" content="Conteo y proyección independiente de las elecciones del Club Atlético Peñarol, 12 de diciembre de 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="top">
+  <div><h1>Elecciones Peñarol 2026</h1>
+   <div class="sub" id="sub">Sábado 12 de diciembre · 10 a 20 h · proyección independiente, no oficial</div></div>
+  <div class="vivo" id="badge">cargando…</div>
+ </div>
+ <nav id="tabs">
+  <button data-tab="vivo" class="on">En vivo</button>
+  <button data-tab="previa">Proyección previa</button>
+  <button data-tab="encuestas">Encuestas</button>
+  <button data-tab="historia">Historia</button>
+  <button data-tab="metodo">Metodología</button>
+ </nav>
+</header>
+<main>
+<!-- EN VIVO -->
+<section id="vivo" class="tab on">
+ <div class="kpis" id="kpis"></div>
+ <div class="card aviso" id="aviso"></div>
+ <div class="grid2">
+  <div class="card"><h2>Conteo oficial <small id="conteo-hora"></small></h2><div id="conteo"></div></div>
+  <div class="card"><h2>Proyección del resultado final <small id="proy-hora"></small></h2><div id="proy"></div></div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h2>Consejo Directivo (11 cargos)</h2><div id="consejo"></div>
+   <p class="nota">Reparto más probable según la proyección. D'Hondt entre las fórmulas que superan el cociente (válidos ÷ 11).</p></div>
+  <div class="card"><h2>Participación durante el día</h2><canvas id="ch-part"></canvas>
+   <p class="nota">Línea punteada: ritmo de 2023 (3.901 a las 13:00, 8.501 a las 15:30, 11.872 a las 18:30, @OficialCAP).</p></div>
+ </div>
+ <div class="card"><h2>Cómo se movió la proyección</h2><canvas id="ch-evol"></canvas></div>
+ <div class="card"><h2>Votos por lista <small>(último informe)</small></h2><div id="listas"></div></div>
+</section>
+
+<!-- PREVIA -->
+<section id="previa" class="tab">
+ <div class="card"><h2>Proyección previa a la elección</h2><p class="nota" id="previa-nota"></p><div id="previa-tabla"></div></div>
+ <div class="card"><h2>Consejo Directivo: distribución de cargos por fórmula</h2><div id="previa-consejo"></div></div>
+</section>
+
+<!-- ENCUESTAS -->
+<section id="encuestas" class="tab">
+ <div class="card"><h2>Promediador de encuestas</h2>
+  <p class="nota">Elegí qué encuestas entran y cómo se ponderan. El cálculo (promedio, simulación y reparto del consejo) corre en tu navegador.</p>
+  <div class="controles">
+   <label>Vida media (días) <input type="range" id="c-vida" min="3" max="60" value="10"><b id="v-vida">10</b></label>
+   <label>Error por fórmula (pts a 30 %) <input type="range" id="c-err" min="1" max="10" step="0.5" value="4.5"><b id="v-err">4,5</b></label>
+   <label><input type="checkbox" id="c-n" checked> Ponderar por tamaño de muestra (√n)</label>
+   <label><input type="checkbox" id="c-casa" checked> Una encuesta por difusor (la última)</label>
+  </div>
+  <div id="enc-lista"></div>
+  <div class="grid2"><div id="prom-tabla"></div><div id="prom-consejo"></div></div>
+ </div>
+ <div class="card"><h2>Todas las encuestas difundidas</h2><canvas id="ch-enc"></canvas><div id="enc-tabla"></div>
+  <p class="nota">Casi todas son de parte (las difunden las campañas); las de octubre incluyen a Ruglio y Lazzarino, que después no se presentaron.</p></div>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia" class="tab">
+ <div class="card"><h2>Participación 2008–2026</h2><canvas id="ch-padron"></canvas></div>
+ <div class="card"><h2>Resultados anteriores</h2><div id="hist-tabla"></div></div>
+ <div class="card"><h2>La noche de 2023</h2><div id="noche23"></div></div>
+</section>
+
+<!-- METODOLOGÍA -->
+<section id="metodo" class="tab">
+ <div class="card texto">
+  <h2>De dónde salen los datos</h2>
+  <p>El club no publica resultados por mesa ni un servicio de datos. Durante el día publica en X (@OficialCAP) cuántos votos se emitieron; después del cierre publica <b>informes oficiales de escrutinio primario</b> en imágenes, con votos por fórmula y por lista, blancos, anulados, observados y «N mesas de un total de M». En 2023 salieron a las 21:15, 21:45 y 22:20.</p>
+  <p>Un proceso lee la cuenta cada 2 minutos, baja las imágenes nuevas, las lee y <b>verifica la aritmética</b>: las fórmulas más blancos, anulados y observados tienen que dar el total, y las listas su total. Un informe que no cierra no se carga hasta que una persona lo revise.</p>
+  <h2>Cómo se proyecta</h2>
+  <p>Resultado final = votos contados + votos que faltan + observados. Los votos que faltan salen de la participación oficial y del ritmo de votación de 2023. Su reparto se toma del contado, con un margen de 5 puntos por fórmula: el primer informe de 2023 (21 mesas) sobreestimó al líder en 4,1 puntos. Los observados (≈7,5 %) se cuentan el miércoles siguiente y se simulan aparte. Con 20.000 simulaciones se obtienen el rango 10–90, la probabilidad de presidir y el reparto del consejo.</p>
+  <p>Ensayo con 2023: con 12 % de los votos contados el modelo daba 96 % a Ruglio y el resultado final cayó dentro de todos los rangos.</p>
+  <h2>Reglas</h2>
+  <p>Preside la fórmula más votada (suma de sus listas). Los 11 cargos se reparten por D'Hondt entre las fórmulas que superan el cociente (válidos ÷ 11). Esta regla es una reconstrucción: reproduce los consejos de 2017 (4-4-3), 2020 (4-4-2-1) y 2023 (5-5-1).</p>
+  <h2>Fuentes</h2><div id="fuentes"></div>
+  <p class="nota">Sitio independiente, hecho por un hincha; no está vinculado al Club Atlético Peñarol ni a ninguna agrupación.</p>
+ </div>
+</section>
+</main>
+<footer id="pie"></footer>
+<script src="lib/chart.umd.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
