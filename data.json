@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T20:38:12-03:00",
+ "actualizado": "2026-12-12T20:41:09-03:00",
  "estado": "cerrado",
  "eleccion": {
   "nombre": "Elecciones del Club Atlético Peñarol 2026",
@@ -37,11 +37,17 @@
   }
  },
  "votantes_esperados": {
-  "mediana": 13064,
-  "p10": 11708,
-  "p90": 14435
+  "mediana": 12552,
+  "p10": 12450,
+  "p90": 12655
  },
- "participacion": [],
+ "participacion": [
+  {
+   "hora": "19:40",
+   "votos": 12300,
+   "fuente": "Subrayado (@Subrayado, x.com/Subrayado/status/2131882170616586713): 'faltan 20 minutos para el cierre, votaron más de 12.300 socios'"
+  }
+ ],
  "ritmo_2023": [
   {
    "hora": "13:00",
@@ -734,7 +740,7 @@
  },
  "vivo": null,
  "ciclo": {
-  "hora": "20:38:12",
+  "hora": "20:41:09",
   "colector_x": "ok, 0 cortes nuevos",
   "informes_pendientes_de_verificacion": 0
  }
