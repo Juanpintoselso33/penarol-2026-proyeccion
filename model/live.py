@@ -55,11 +55,16 @@ def publicar(forzar):
     subprocess.run(g + ["add"] + FILES, check=True)
     r = subprocess.run(g + ["commit", "-q", "-m", "Datos " + datetime.now(UY).strftime("%d/%m %H:%M")],
                        capture_output=True, text=True)
-    if r.returncode == 0:
-        subprocess.run(g + ["push", "-q", "origin", "datos"], check=True, timeout=90)
-        LATIDO.write_text(str(time.time()))
-        return True
-    return False
+    # empujar aunque no haya commit nuevo: si un push anterior falló (13/12 01:21, sin DNS),
+    # el commit quedó local y hay que mandarlo igual; una falla de red no tumba el ciclo
+    try:
+        subprocess.run(g + ["push", "-q", "origin", "datos"], check=True, timeout=90,
+                       capture_output=True, text=True)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+        print("push falló:", (getattr(e, "stderr", "") or str(e)).strip()[:200], flush=True)
+        return False
+    LATIDO.write_text(str(time.time()))
+    return r.returncode == 0
 
 
 def main():
