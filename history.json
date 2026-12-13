@@ -539,15 +539,15 @@
  {
   "hora": "22:26",
   "tweet_id": "2131923664689852457",
-  "fuente": "@OficialCAP 22:26, imagen HZYdQ-lWYAAsI2C (lectura validada, sonnet)",
-  "mesas_escrutadas": null,
-  "mesas_total": null,
+  "fuente": "@OficialCAP 22:26, imagen HZYdQ-lWYAAsI2C (lectura validada, sonnet) · «Escrutinio primario» completo (la imagen no trae mesas; se marca 65/65)",
+  "mesas_escrutadas": 65,
+  "mesas_total": 65,
   "votos_contados": 12013,
   "total_informe": 13088,
   "observados_informados": 985,
   "blanco": 42,
   "anulados": 48,
-  "fraccion_escrutada": 0.998,
+  "fraccion_escrutada": 1.0,
   "contado": {
    "damiani": {
     "votos": 3180,
@@ -599,7 +599,7 @@
     "pct": 26.4,
     "p10": 25.9,
     "p90": 27.0,
-    "votos": 3471,
+    "votos": 3436,
     "p_presidente": 0.0,
     "consejeros_med": 3,
     "consejeros_dist": [
@@ -623,9 +623,9 @@
     "listas": "1891 · 14 (oficialismo)",
     "color": "#e8e8e8",
     "pct": 32.1,
-    "p10": 31.5,
-    "p90": 32.7,
-    "votos": 4209,
+    "p10": 31.6,
+    "p90": 32.6,
+    "votos": 4167,
     "p_presidente": 1.0,
     "consejeros_med": 4,
     "consejeros_dist": [
@@ -649,9 +649,9 @@
     "listas": "21 · 135 · 7 · 82",
     "color": "#4fa3e0",
     "pct": 29.6,
-    "p10": 29.0,
+    "p10": 29.1,
     "p90": 30.1,
-    "votos": 3881,
+    "votos": 3841,
     "p_presidente": 0.0,
     "consejeros_med": 4,
     "consejeros_dist": [
@@ -677,7 +677,7 @@
     "pct": 7.0,
     "p10": 6.5,
     "p90": 7.5,
-    "votos": 916,
+    "votos": 907,
     "p_presidente": 0.0,
     "consejeros_med": 0,
     "consejeros_dist": [
@@ -703,7 +703,7 @@
     "pct": 4.9,
     "p10": 4.5,
     "p90": 5.4,
-    "votos": 637,
+    "votos": 630,
     "p_presidente": 0.0,
     "consejeros_med": 0,
     "consejeros_dist": [
