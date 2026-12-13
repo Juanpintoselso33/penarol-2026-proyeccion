@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T12:28:00-03:00",
+ "actualizado": "2026-12-13T12:40:01-03:00",
  "estado": "escrutinio_completo",
  "eleccion": {
   "nombre": "Elecciones del Club Atlético Peñarol 2026",
@@ -941,7 +941,7 @@
   }
  },
  "ciclo": {
-  "hora": "12:28:00",
+  "hora": "12:40:00",
   "colector_x": "ok, 0 cortes nuevos",
   "informes_pendientes_de_verificacion": 0
  }
