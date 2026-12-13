@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T22:21:42-03:00",
+ "actualizado": "2026-12-12T22:27:50-03:00",
  "estado": "escrutinio",
  "eleccion": {
   "nombre": "Elecciones del Club Atlético Peñarol 2026",
@@ -38,7 +38,7 @@
  },
  "votantes_esperados": {
   "mediana": 13121,
-  "p10": 12937,
+  "p10": 13088,
   "p90": 13308
  },
  "participacion": [
@@ -744,59 +744,77 @@
   ]
  },
  "vivo": {
-  "hora": "21:41",
-  "tweet_id": null,
-  "fuente": "NO OFICIAL: resultados parciales de El Espectador (x.com/ElEspectadorUy/status/2131912340417179974). Votos absolutos por fórmula; mesas estimadas; sin blancos/anulados/observados.",
-  "mesas_escrutadas": 54,
-  "mesas_total": 65,
-  "votos_contados": 10557,
-  "total_informe": 10557,
-  "observados_informados": 0,
-  "blanco": 0,
-  "anulados": 0,
-  "fraccion_escrutada": 0.875,
+  "hora": "22:26",
+  "tweet_id": "2131923664689852457",
+  "fuente": "@OficialCAP 22:26, imagen HZYdQ-lWYAAsI2C (lectura validada, sonnet)",
+  "mesas_escrutadas": null,
+  "mesas_total": null,
+  "votos_contados": 12013,
+  "total_informe": 13088,
+  "observados_informados": 985,
+  "blanco": 42,
+  "anulados": 48,
+  "fraccion_escrutada": 0.998,
   "contado": {
    "damiani": {
-    "votos": 2745,
-    "pct": 26.0
+    "votos": 3180,
+    "pct": 26.47
    },
    "solomita": {
-    "votos": 3425,
-    "pct": 32.44
+    "votos": 3856,
+    "pct": 32.1
    },
    "evaristo": {
-    "votos": 3132,
-    "pct": 29.67
+    "votos": 3555,
+    "pct": 29.59
    },
    "sanchez": {
-    "votos": 723,
-    "pct": 6.85
+    "votos": 839,
+    "pct": 6.98
    },
    "garcia": {
-    "votos": 532,
-    "pct": 5.04
+    "votos": 583,
+    "pct": 4.85
    }
   },
-  "listas": {},
-  "p_presidente_sin_observados": 0.003,
+  "listas": {
+   "3": 464,
+   "10": 2220,
+   "11": 397,
+   "66": 96,
+   "LEMA JPD - AR": 3,
+   "1414": 583,
+   "7": 290,
+   "21": 1659,
+   "82": 1127,
+   "135": 476,
+   "LEMA EG - GG": 3,
+   "6": 699,
+   "87": 139,
+   "LEMA SS - AG": 1,
+   "14": 840,
+   "1891": 3009,
+   "LEMA MS - JT": 7
+  },
+  "p_presidente_sin_observados": 0.0,
   "formulas": [
    {
     "key": "damiani",
     "nombre": "Damiani – Ruibal",
     "listas": "10 · 3 · 11 · 66",
     "color": "#f5c400",
-    "pct": 26.0,
-    "p10": 25.1,
-    "p90": 26.9,
-    "votos": 3386,
+    "pct": 26.4,
+    "p10": 25.9,
+    "p90": 27.0,
+    "votos": 3471,
     "p_presidente": 0.0,
     "consejeros_med": 3,
     "consejeros_dist": [
      0.0,
      0.0,
      0.0,
-     0.999,
-     0.001,
+     1.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -811,11 +829,11 @@
     "nombre": "Solomita – Trostchansky",
     "listas": "1891 · 14 (oficialismo)",
     "color": "#e8e8e8",
-    "pct": 32.4,
+    "pct": 32.1,
     "p10": 31.5,
-    "p90": 33.3,
-    "votos": 4227,
-    "p_presidente": 0.993,
+    "p90": 32.7,
+    "votos": 4209,
+    "p_presidente": 1.0,
     "consejeros_med": 4,
     "consejeros_dist": [
      0.0,
@@ -838,17 +856,17 @@
     "listas": "21 · 135 · 7 · 82",
     "color": "#4fa3e0",
     "pct": 29.6,
-    "p10": 28.7,
-    "p90": 30.6,
-    "votos": 3863,
-    "p_presidente": 0.007,
+    "p10": 29.0,
+    "p90": 30.1,
+    "votos": 3881,
+    "p_presidente": 0.0,
     "consejeros_med": 4,
     "consejeros_dist": [
      0.0,
      0.0,
      0.0,
-     0.002,
-     0.998,
+     0.0,
+     1.0,
      0.0,
      0.0,
      0.0,
@@ -863,15 +881,15 @@
     "nombre": "S. Sánchez – A. González",
     "listas": "6 · 87",
     "color": "#e07b39",
-    "pct": 6.8,
-    "p10": 6.0,
-    "p90": 7.7,
-    "votos": 892,
+    "pct": 7.0,
+    "p10": 6.5,
+    "p90": 7.5,
+    "votos": 916,
     "p_presidente": 0.0,
     "consejeros_med": 0,
     "consejeros_dist": [
-     0.999,
-     0.001,
+     1.0,
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -889,10 +907,10 @@
     "nombre": "F. García – Gedanke",
     "listas": "1414",
     "color": "#a27ae0",
-    "pct": 5.1,
-    "p10": 4.3,
-    "p90": 5.9,
-    "votos": 661,
+    "pct": 4.9,
+    "p10": 4.5,
+    "p90": 5.4,
+    "votos": 637,
     "p_presidente": 0.0,
     "consejeros_med": 0,
     "consejeros_dist": [
@@ -919,12 +937,12 @@
     "sanchez": 0,
     "garcia": 0
    },
-   "prob": 0.998
+   "prob": 1.0
   }
  },
  "ciclo": {
-  "hora": "22:21:42",
-  "colector_x": "ok, 0 cortes nuevos",
+  "hora": "22:27:50",
+  "colector_x": "ok, 1 cortes nuevos",
   "informes_pendientes_de_verificacion": 0
  }
 }

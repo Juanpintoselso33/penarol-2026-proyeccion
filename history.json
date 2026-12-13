@@ -356,5 +356,381 @@
    },
    "prob": 0.998
   }
+ },
+ {
+  "hora": "22:07",
+  "tweet_id": null,
+  "fuente": "NO OFICIAL: @URUGUAYLATECAP (x.com/URUGUAYLATECAP/status/2131922754290987367), 22:07, 55 de 66 mesas; total 10.253 coincide con La Oral Deportiva/Universal 970. 'observados' = total − válidos (incluye blancos/anulados).",
+  "mesas_escrutadas": 55,
+  "mesas_total": 66,
+  "votos_contados": 9194,
+  "total_informe": 10253,
+  "observados_informados": 1059,
+  "blanco": 0,
+  "anulados": 0,
+  "fraccion_escrutada": 0.769,
+  "contado": {
+   "damiani": {
+    "votos": 2505,
+    "pct": 27.25
+   },
+   "solomita": {
+    "votos": 2904,
+    "pct": 31.59
+   },
+   "evaristo": {
+    "votos": 2704,
+    "pct": 29.41
+   },
+   "sanchez": {
+    "votos": 623,
+    "pct": 6.78
+   },
+   "garcia": {
+    "votos": 458,
+    "pct": 4.98
+   }
+  },
+  "listas": {},
+  "p_presidente_sin_observados": 0.0,
+  "formulas": [
+   {
+    "key": "damiani",
+    "nombre": "Damiani – Ruibal",
+    "listas": "10 · 3 · 11 · 66",
+    "color": "#f5c400",
+    "pct": 27.2,
+    "p10": 25.8,
+    "p90": 28.7,
+    "votos": 3549,
+    "p_presidente": 0.005,
+    "consejeros_med": 3,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.88,
+     0.12,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "solomita",
+    "nombre": "Solomita – Trostchansky",
+    "listas": "1891 · 14 (oficialismo)",
+    "color": "#e8e8e8",
+    "pct": 31.5,
+    "p10": 30.1,
+    "p90": 33.0,
+    "votos": 4111,
+    "p_presidente": 0.883,
+    "consejeros_med": 4,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.009,
+     0.99,
+     0.001,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "evaristo",
+    "nombre": "E. González – Guerra",
+    "listas": "21 · 135 · 7 · 82",
+    "color": "#4fa3e0",
+    "pct": 29.4,
+    "p10": 27.9,
+    "p90": 30.8,
+    "votos": 3829,
+    "p_presidente": 0.112,
+    "consejeros_med": 4,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.133,
+     0.868,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "sanchez",
+    "nombre": "S. Sánchez – A. González",
+    "listas": "6 · 87",
+    "color": "#e07b39",
+    "pct": 6.8,
+    "p10": 5.4,
+    "p90": 8.2,
+    "votos": 881,
+    "p_presidente": 0.0,
+    "consejeros_med": 0,
+    "consejeros_dist": [
+     0.979,
+     0.021,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "garcia",
+    "nombre": "F. García – Gedanke",
+    "listas": "1414",
+    "color": "#a27ae0",
+    "pct": 5.0,
+    "p10": 3.8,
+    "p90": 6.5,
+    "votos": 652,
+    "p_presidente": 0.0,
+    "consejeros_med": 0,
+    "consejeros_dist": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "consejo": {
+   "reparto": {
+    "damiani": 3,
+    "solomita": 4,
+    "evaristo": 4,
+    "sanchez": 0,
+    "garcia": 0
+   },
+   "prob": 0.858
+  }
+ },
+ {
+  "hora": "22:26",
+  "tweet_id": "2131923664689852457",
+  "fuente": "@OficialCAP 22:26, imagen HZYdQ-lWYAAsI2C (lectura validada, sonnet)",
+  "mesas_escrutadas": null,
+  "mesas_total": null,
+  "votos_contados": 12013,
+  "total_informe": 13088,
+  "observados_informados": 985,
+  "blanco": 42,
+  "anulados": 48,
+  "fraccion_escrutada": 0.998,
+  "contado": {
+   "damiani": {
+    "votos": 3180,
+    "pct": 26.47
+   },
+   "solomita": {
+    "votos": 3856,
+    "pct": 32.1
+   },
+   "evaristo": {
+    "votos": 3555,
+    "pct": 29.59
+   },
+   "sanchez": {
+    "votos": 839,
+    "pct": 6.98
+   },
+   "garcia": {
+    "votos": 583,
+    "pct": 4.85
+   }
+  },
+  "listas": {
+   "3": 464,
+   "10": 2220,
+   "11": 397,
+   "66": 96,
+   "LEMA JPD - AR": 3,
+   "1414": 583,
+   "7": 290,
+   "21": 1659,
+   "82": 1127,
+   "135": 476,
+   "LEMA EG - GG": 3,
+   "6": 699,
+   "87": 139,
+   "LEMA SS - AG": 1,
+   "14": 840,
+   "1891": 3009,
+   "LEMA MS - JT": 7
+  },
+  "p_presidente_sin_observados": 0.0,
+  "formulas": [
+   {
+    "key": "damiani",
+    "nombre": "Damiani – Ruibal",
+    "listas": "10 · 3 · 11 · 66",
+    "color": "#f5c400",
+    "pct": 26.4,
+    "p10": 25.9,
+    "p90": 27.0,
+    "votos": 3471,
+    "p_presidente": 0.0,
+    "consejeros_med": 3,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "solomita",
+    "nombre": "Solomita – Trostchansky",
+    "listas": "1891 · 14 (oficialismo)",
+    "color": "#e8e8e8",
+    "pct": 32.1,
+    "p10": 31.5,
+    "p90": 32.7,
+    "votos": 4209,
+    "p_presidente": 1.0,
+    "consejeros_med": 4,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "evaristo",
+    "nombre": "E. González – Guerra",
+    "listas": "21 · 135 · 7 · 82",
+    "color": "#4fa3e0",
+    "pct": 29.6,
+    "p10": 29.0,
+    "p90": 30.1,
+    "votos": 3881,
+    "p_presidente": 0.0,
+    "consejeros_med": 4,
+    "consejeros_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "sanchez",
+    "nombre": "S. Sánchez – A. González",
+    "listas": "6 · 87",
+    "color": "#e07b39",
+    "pct": 7.0,
+    "p10": 6.5,
+    "p90": 7.5,
+    "votos": 916,
+    "p_presidente": 0.0,
+    "consejeros_med": 0,
+    "consejeros_dist": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "key": "garcia",
+    "nombre": "F. García – Gedanke",
+    "listas": "1414",
+    "color": "#a27ae0",
+    "pct": 4.9,
+    "p10": 4.5,
+    "p90": 5.4,
+    "votos": 637,
+    "p_presidente": 0.0,
+    "consejeros_med": 0,
+    "consejeros_dist": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "consejo": {
+   "reparto": {
+    "damiani": 3,
+    "solomita": 4,
+    "evaristo": 4,
+    "sanchez": 0,
+    "garcia": 0
+   },
+   "prob": 1.0
+  }
  }
 ]
